@@ -1,0 +1,26 @@
+{
+  "name": "selfie-image-quality-checker",
+  "version": "0.1.0",
+  "description": "Check a selfie for blur, brightness, contrast and exposure before it goes to face recognition or a liveness check.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "selfie-quality": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "selfie",
+    "image-quality",
+    "blur-detection",
+    "face-recognition",
+    "liveness-detection",
+    "kyc",
+    "ekyc"
+  ],
+  "license": "MIT"
+}
